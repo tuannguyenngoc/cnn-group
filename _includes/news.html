@@ -16,7 +16,7 @@
 
   <h4>All News</h4>
 
-  {% for article in site.data.news limit:9 %}
+  {% for article in site.data.news limit:5 %}
     <div>
       <strong>{{ article.date | escape }}</strong>
       {{ article.headline | markdownify }}
